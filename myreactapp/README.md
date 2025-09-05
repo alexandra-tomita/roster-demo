@@ -1,18 +1,15 @@
-# Miami Heat Player Cards
+# Blazers Player Cards
 
-A React application featuring interactive player profile cards for the Miami Heat basketball team, inspired by modern sports roster displays.
+A React application featuring interactive player profile cards for the Blazers basketball team, inspired by modern sports roster displays.
 
 ## Features
 
 ### 🏀 Interactive Player Cards
 - **Player Information**: Name, position, jersey number, and team branding
-- **Dynamic Theming**: Each player has a unique color scheme
-- **Two-Way Contract Support**: Special labeling for two-way contract players
-
+  
 ### 🎯 Interactive Elements
 - **Click Image to Flip**: Click on the player image to reveal fun facts about each player
 - **Stats Expansion**: Click the "+ STATS" button to view detailed season statistics
-- **Shop Button**: Interactive shop button for each player (currently logs to console)
 
 ### 🎨 Visual Design
 - **3D Flip Animation**: Smooth card flip animation when revealing fun facts
@@ -24,7 +21,6 @@ A React application featuring interactive player profile cards for the Miami Hea
 1. **View Player Cards**: Cards display in a responsive grid layout
 2. **Flip for Fun Facts**: Click on any player image to flip the card and see interesting facts
 3. **View Statistics**: Click the "+ STATS" button to see detailed player statistics
-4. **Return to Player**: Use the "← Back to Player" button to return to the front of the card
 
 ## Technical Details
 
@@ -68,8 +64,6 @@ Edit `src/data/players.js` to add new players with their:
 - Basic information (name, position, number)
 - Statistics (PPG, RPG, APG, etc.)
 - Fun facts
-- Theme color
-- Two-way contract status
 
 ### Modifying Styles
 - Card appearance: `src/components/PlayerCard.css`
